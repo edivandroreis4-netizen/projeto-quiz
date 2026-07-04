@@ -23,7 +23,7 @@ Projeto desenvolvido em JavaScript com Node.js para praticar lógica de programa
 
 Clone o repositório:
 
-```bash
+```bash 
 git clone https://github.com/edivandroreis4-netizen/projeto-quiz.git
 
 Neste projeto foram praticados conceitos importantes de JavaScript:
